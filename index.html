@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Bia 🌻</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Canvas do céu -->
+
+<canvas id="sky"></canvas>
+
+<!-- Música -->
+
+<audio id="music" loop>
+    <source src="Musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Lua -->
+
+<div class="moon"></div>
+
+<!-- Neblina -->
+
+<div class="fog fog1"></div>
+<div class="fog fog2"></div>
+
+<!-- Conteúdo -->
+
+<div class="container">
+
+    <!-- Tela inicial -->
+
+    <section id="welcome">
+
+        <h1>
+
+            Olá,
+            <span>Bia 🌻</span>
+
+        </h1>
+
+        <p>
+
+            Fiz uma pequena surpresa...
+
+            <br><br>
+
+            Espero que goste.
+
+        </p>
+
+        <button id="start">
+
+            Começar ✨
+
+        </button>
+
+    </section>
+
+    <!-- História -->
+
+    <section id="story" class="hidden">
+
+        <div id="typing"></div>
+
+    </section>
+
+    <!-- Constelação -->
+
+    <section id="constellation" class="hidden">
+
+        <div id="flower">
+
+            🌻
+
+        </div>
+
+        <p>
+
+            Às vezes...
+
+            <br>
+
+            pequenos detalhes iluminam uma noite inteira.
+
+        </p>
+
+    </section>
+
+    <!-- Final -->
+
+    <section id="ending" class="hidden">
+
+        <div id="heart">
+
+            ❤
+
+        </div>
+
+        <h2>
+
+            Algumas pessoas entram na nossa vida
+
+            sem fazer barulho...
+
+        </h2>
+
+        <p id="finalText">
+
+            ...mas conseguem iluminar um universo inteiro.
+
+        </p>
+
+        <button id="restart">
+
+            Ver novamente 🌙
+
+        </button>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
